@@ -31,9 +31,9 @@ And that's all folks.
 
 ### Hackathon Journey
 ##### **On a Journey to complete 100 Hackathons**
-##### **Number of Hackathon's Participated & Completed:** 75 Hackathons
-##### **Number of days spent at hackathon's:** 204 days
-##### **Number of Hackathon's Won:** 22 Hackathons
+##### **Number of Hackathon's Participated & Completed:** 83 Hackathons
+##### **Number of days spent at hackathon's:** 248 days
+##### **Number of Hackathon's Won:** 24 Hackathons
 
 🏅Achievements Accomplished 🏅
 - 2016 - 1st Prize, Ed-Tech Hackathon
@@ -57,6 +57,8 @@ And that's all folks.
 - 2026 - Top 20 finalist for UCWS Hackathon 2026, 10K USD API Credits
 - 2026 - Top 30 finalist for BUIDL_OPC_Hackathon_SG, 4.5K USD AWS API Credits
 - 2026 - Best Vertical Solution (Family Office Track), One AI Hackathon by Cybrdeck
+- 2026 - First Runner-Up, SG × SWK Friendship AI Business Design Hackathon — US$200 Kimi AI Credits + Trophy
+- 2026 - Best Project — Best Use of GPT-Image-2.5, GPT-6 Astra Hackathon: Singapore — US$5,000 OpenAI Credits
 
 
 ### Sites to Visit:
