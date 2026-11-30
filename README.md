@@ -59,6 +59,7 @@ And that's all folks.
 - 2026 - Best Vertical Solution (Family Office Track), One AI Hackathon by Cybrdeck
 - 2026 - First Runner-Up, SG × SWK Friendship AI Business Design Hackathon — US$200 Kimi AI Credits + Trophy
 - 2026 - Best Project — Best Use of GPT-Image-2.5, GPT-6 Astra Hackathon: Singapore — US$5,000 OpenAI Credits
+- 2026 — Best use of ChatGPT, AI Voice Hackathon 2026 by JTC, SG Innovate & InWorlds - 3 Mths Openai Pro (100 USD Plan) Subscription
 
 
 ### Sites to Visit:
